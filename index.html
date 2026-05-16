@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NafiSpace | Restaurant Portfolio</title>
+  <meta name="description" content="Portfolio uchun original responsive restaurant website loyihasi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Saffron Table bosh sahifa">
+      <span class="brand-mark"><img class="brand-mark" src="assets/photo_2025-08-08_17-27-03.jpg" alt="logo"></span>
+      <span>NafiSpace</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Menyuni ochish" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-links" aria-label="Asosiy navigatsiya">
+      <a href="#menu">Menyu</a>
+      <a href="#about">Biz haqimizda</a>
+      <a href="#offers">Maxsus takliflar</a>
+      <a href="#booking">Bron qilish</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-image" src="assets/hero-restaurant.png" alt="Saffron Table restaurantidagi iliq kechki ovqat dasturxoni">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Milliy ta’mning zamonaviy nafasi</p>
+        <h1>NafiSpace</h1>
+        <p class="hero-text">Yangi tayyorlangan nafis taomlar va unutilmas lazzatlar sizni kutmoqda.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#booking">Stol band qilish</a>
+          <a class="btn btn-ghost" href="#menu">Menyuni ko‘rish</a>
+        </div>
+      </div>
+      <div class="hero-note" aria-label="Restaurant reytingi">
+        <strong>4.9</strong>
+        <span>Mehmonlarimizning fikri</span>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">Maxsus taomlar</p>
+        <h2>Chef tanlovi</h2>
+        <p>Har bir taom mahalliy mahsulot, mavsumiy ziravor va zamonaviy servis bilan tayyorlanadi.</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <div class="dish-visual dish-one"></div>
+          <div class="card-body">
+            <div>
+              <h3>Saffron Plov Bowl</h3>
+              <p>Ziravorli guruch, mayin mol go‘shti, no‘xat va pishirilgan sabzi.</p>
+            </div>
+            <span class="price">89 000 so‘m</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="dish-visual dish-two"></div>
+          <div class="card-body">
+            <div>
+              <h3>Herb Lamb Skewers</h3>
+              <p>Rayhonli marinad, ko‘mirda pishgan qo‘y go‘shti va anor sousi.</p>
+            </div>
+            <span class="price">118 000 so‘m</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="dish-visual dish-three"></div>
+          <div class="card-body">
+            <div>
+              <h3>Silk Road Salad</h3>
+              <p>Ko‘katlar, pishloq, bodring, yong‘oq va limonli zaytun yog‘i.</p>
+            </div>
+            <span class="price">54 000 so‘m</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-copy">
+        <p class="eyebrow">About restaurant</p>
+        <h2>O‘zbek mehmondo‘stligi, zamonaviy talqinda</h2>
+        <p>Saffron Table portfolio loyihasi milliy ta’m va minimal, premium web dizaynni birlashtiradi. Sahifa foydalanuvchini tez band qilishga olib boradi, shu bilan birga restaurant muhitini aniq his qildiradi.</p>
+      </div>
+      <div class="stats">
+        <div>
+          <strong>36</strong>
+          <span>Mavsumiy taom</span>
+        </div>
+        <div>
+          <strong>12</strong>
+          <span>Chef maxsus sousi</span>
+        </div>
+        <div>
+          <strong>7</strong>
+          <span>Kunlik brunch</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section offers-section" id="offers">
+      <div class="section-heading compact">
+        <p class="eyebrow">Special offers</p>
+        <h2>Bugungi takliflar</h2>
+      </div>
+
+      <div class="offers-grid">
+        <article class="offer-card">
+          <span>Lunch set</span>
+          <h3>12:00 - 15:00 oralig‘ida 20% chegirma</h3>
+          <p>Asosiy taom, salat va ichimlik birgalikda arzonroq narxda.</p>
+        </article>
+        <article class="offer-card accent">
+          <span>Family table</span>
+          <h3>4 kishilik setga desert sovg‘a</h3>
+          <p>Dam olish kuni oilaviy bandlovlar uchun maxsus shirinlik.</p>
+        </article>
+        <article class="offer-card">
+          <span>Date night</span>
+          <h3>Kechki bandlovga mocktail juftligi</h3>
+          <p>Romantik kecha uchun yengil ichimliklar chefdan bonus.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reviews-section">
+      <div class="section-heading">
+        <p class="eyebrow">Customer reviews</p>
+        <h2>Mehmonlar fikri</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <p>“Taomlar tanish, lekin servis va taqdimot juda zamonaviy. Portfolio uchun ham juda ko‘rgazmali loyiha.”</p>
+          <strong>Aziza Karimova</strong>
+        </article>
+        <article class="review-card">
+          <p>“Booking form ishlashi, mobile ko‘rinish va card hoverlari ish beruvchi e’tiborini tortadi.”</p>
+          <strong>Jasur Aliyev</strong>
+        </article>
+        <article class="review-card">
+          <p>“Ranglar iliq, sahifa tez o‘qiladi, menu va takliflar aniq joylashgan.”</p>
+          <strong>Madina Sobirova</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+      <div class="booking-copy">
+        <p class="eyebrow">Booking form</p>
+        <h2>Stol band qiling</h2>
+        <p>Forma JavaScript orqali tekshiriladi: bo‘sh maydon, noto‘g‘ri telefon, eski sana va mehmon soni xatolari foydalanuvchiga darhol ko‘rsatiladi.</p>
+      </div>
+
+      <form class="booking-form" id="bookingForm" novalidate>
+        <div class="form-row">
+          <label for="name">Ism</label>
+          <input id="name" name="name" type="text" placeholder="Masalan: Dilshod" autocomplete="name">
+          <small class="error-message"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Telefon</label>
+          <input id="phone" name="phone" type="tel" placeholder="+998 90 123 45 67" autocomplete="tel">
+          <small class="error-message"></small>
+        </div>
+
+        <div class="form-row split">
+          <div>
+            <label for="date">Sana</label>
+            <input id="date" name="date" type="date">
+            <small class="error-message"></small>
+          </div>
+          <div>
+            <label for="time">Vaqt</label>
+            <input id="time" name="time" type="time">
+            <small class="error-message"></small>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="guests">Mehmonlar soni</label>
+          <input id="guests" name="guests" type="number" min="1" max="12" placeholder="2">
+          <small class="error-message"></small>
+        </div>
+
+        <button class="btn btn-primary form-button" type="submit">Band qilish</button>
+        <p class="success-message" id="successMessage" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Biz bilan bog‘laning</h2>
+      </div>
+      <div class="contact-grid">
+        <a href="tel:+998901234567">+998 90 123 45 67</a>
+        <a href="mailto:hello@saffrontable.uz">hello@saffrontable.uz</a>
+        <span>Toshkent, Amir Temur ko‘chasi 24</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Saffron Table. Portfolio uchun original restaurant website.</p>
+    <a href="#home">Yuqoriga qaytish</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
